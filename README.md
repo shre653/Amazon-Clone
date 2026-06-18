@@ -37,9 +37,17 @@ While building this project, I practiced:
 * Organizing project files and assets
 * Building a responsive and user-friendly interface
 
+
 ## 📸 Project Preview
 
-Add screenshots of the project here.
+### Homepage
+![Homepage](Screenshot(177).png)
+
+### Product Section
+![Product Section](Screenshot(178).png)
+
+### Footer Section
+![Footer Section](Screenshot(179).png)
 
 ## 🔮 Future Improvements
 
